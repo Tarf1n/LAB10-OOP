@@ -1,0 +1,18 @@
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\Lab 10 2.csproj.AssemblyReference.cache
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\Lab 10 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\Lab 10 2.AssemblyInfoInputs.cache
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\Lab 10 2.AssemblyInfo.cs
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\Lab 10 2.csproj.CoreCompileInputs.cache
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\bin\Release\net8.0\Lab 10 2.exe
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\bin\Release\net8.0\Lab 10 2.deps.json
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\bin\Release\net8.0\Lab 10 2.runtimeconfig.json
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\bin\Release\net8.0\Lab 10 2.dll
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\bin\Release\net8.0\Lab 10 2.pdb
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\bin\Release\net8.0\lab 10.dll
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\bin\Release\net8.0\lab 10.pdb
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\Lab 10 2.csproj.Up2Date
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\Lab 10 2.dll
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\refint\Lab 10 2.dll
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\Lab 10 2.pdb
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\Lab 10 2.genruntimeconfig.cache
+C:\Users\timam\source\repos\Lab 10 2\Lab 10 2\obj\Release\net8.0\ref\Lab 10 2.dll
